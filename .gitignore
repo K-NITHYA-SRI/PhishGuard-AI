@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# Virtual environment and secrets
+venv/
+.env
+
+# SQLite databases
+*.db
+*.sqlite
+*.sqlite3
+
+# Generated reports
+reports/
+*.pdf
+
+# IDE files
+.vscode/
+.idea/
+
+# System files
+.DS_Store
+Thumbs.db
