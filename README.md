@@ -174,3 +174,26 @@ Developed as an AI and cybersecurity portfolio project.
 ---
 
 **PhishGuard AI — Investigate smarter. Detect suspicious signals. Make evidence-based decisions.**
+
+
+## 🏗️ System Architecture
+
+```mermaid
+flowchart TD
+    A[Streamlit Dashboard] --> B[LangGraph Investigation Workflow]
+
+    B --> C[Email Analyzer]
+    B --> D[URL Analyzer]
+    B --> E[VirusTotal Threat Intelligence]
+    
+    C --> F[Risk Assessment Engine]
+    D --> F
+    E --> F
+
+    F --> G[Gemini AI Report Generation]
+
+    G --> H[SQLite Investigation History]
+    G --> I[PDF Report Generation]
+
+    H --> J[Analytics Dashboard]
+```
